@@ -1,0 +1,6 @@
+# Model Files
+*.keras
+*.h5
+
+# Dataset
+dataset/
